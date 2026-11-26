@@ -3,3 +3,8 @@
 *.iml
 *.log
 .DS_Store
+target/
+**/build/
+.gradle/
+local.properties
+*.apk

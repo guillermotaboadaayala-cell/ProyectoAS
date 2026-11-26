@@ -11,7 +11,7 @@ import java.util.ArrayList;
 public class DatosAlSazon {
 
     // Cambia 10.0.2.2 por la IP de tu laptop si pruebas en un celular fisico
-    private static final String URL_SERVIDOR = "http://10.0.2.2:8080/api/sistema?accion=dashboard";
+    private static final String URL_SERVIDOR = "http://20.124.90.243/api/sistema?accion=dashboard";
 
     public static ArrayList<String> listaTodosLotes = new ArrayList<>();
     public static ArrayList<String> listaSoloRefrescos = new ArrayList<>();
